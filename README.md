@@ -10,7 +10,7 @@ Suppresion :
 sed -i '/# >>> c-run setup >>>/,/# <<< c-run setup <<</d' ~/.bashrc && unset -f c-run
 ```
 
-Ne fait que **bashrc** pour le moment et qu'**un seul** fichier à la fois ! 
+Support pour `zshrc` (arch linux) expérimental
 
 ---
 
