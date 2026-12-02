@@ -2,7 +2,7 @@ Commande `c-run` similaire à `go run` pour lancer un code `.c` avec les argumen
 
 Installation/update :
 ```bash
-source <(curl -fsSL https://raw.githubusercontent.com/SyntaxError4Life/c-run/refs/heads/main/install.sh)
+source <(curl -fsSL https://raw.githubusercontent.com/SyntaxError4Life/c-run/refs/heads/zshrc/install.sh)
 ```
 
 Suppresion :
